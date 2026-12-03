@@ -47,9 +47,9 @@ The platform decouples high-level spatial mapping and ROS 2 node execution from 
 
 ## 💻 Software Stack
 
-* **Middleware:** ROS 2 Jazzy Jalisco
-* **Visualization & Telemetry:** RViz2, Foxglove Studio
-* **Languages:** C++, Python, Arduino C/C++
+- **Middleware:** ROS 2 Jazzy Jalisco
+- **Visualization & Telemetry:** RViz2, Foxglove Studio
+- **Languages:** C++, Python, Arduino C/C++
 
 ---
 
@@ -64,22 +64,12 @@ The platform decouples high-level spatial mapping and ROS 2 node execution from 
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src=<img width="1131" height="621" alt="image" src="https://github.com/user-attachments/assets/40861ace-7c08-4d0d-a7c4-07c80eba7fa0" />
- />
-/>
-      <br />
-  <tr>
-    <th align="center" width="50%">3D Spatial Plot</th>
-    <th align="center" width="50%">Ramp Trajectory Map</th>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/e0e2c1f2-0f10-46f2-84f8-eae1930cf63f" alt="Outside of the Pipe" width="100%"/>
+      <img src="https://github.com/user-attachments/assets/e0e2c1f2-0f10-46f2-84f8-eae1930cf63f" alt="3D Spatial Plot" width="100%"/>
       <br />
       <sub><b>3D Odometry & Trajectory Plot</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/7484a8ae-64b2-4956-a56c-81fdc052c2c6" />
+      <img src="https://github.com/user-attachments/assets/7484a8ae-64b2-4956-a56c-81fdc052c2c6" alt="Ramp Trajectory Overlay" width="100%"/>
       <br />
       <sub><b>Outdoor Ramp Calibration & Odometry Overlay</b></sub>
     </td>
@@ -90,14 +80,24 @@ The platform decouples high-level spatial mapping and ROS 2 node execution from 
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/c6e8644b-7b6a-4993-b0d8-873b285150f5" alt="3D Spatial Plot" width="100%"/>
+      <img src="https://github.com/user-attachments/assets/c6e8644b-7b6a-4993-b0d8-873b285150f5" alt="3D Pipe Reconstruction" width="100%"/>
       <br />
       <sub><b>Internal Pipe 3D Point Cloud Reconstruction</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/e7ca3813-c6f0-4da8-a335-e5847615fbdf" alt="3D Pipe Reconstruction" width="100%"/>
+      <img src="https://github.com/user-attachments/assets/e7ca3813-c6f0-4da8-a335-e5847615fbdf" alt="Physical Pipe Exterior" width="100%"/>
       <br />
       <sub><b>Exterior View of Pipe Testbed</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <th align="center" colspan="2">Closed-Loop Indoor Corridor Odometry</th>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="PASTE_YOUR_FLOOR_PLAN_GITHUB_URL_HERE" alt="Lab Wing Closed-Loop Odometry" width="85%"/>
+      <br />
+      <sub><b>Closed-Loop Drift & Pose Estimation Benchmark (Lab Wing Floor Plan)</b></sub>
     </td>
   </tr>
 </table>
@@ -108,4 +108,4 @@ The platform decouples high-level spatial mapping and ROS 2 node execution from 
 
 ## 📂 Documentation
 
-For wiring schematics, ROS 2 launch instructions, and calibration steps, see the **[Full Setup & Process Guide](/Docs/README.md)**.
+For ROS 2 launch instructions see the **[Full Setup & Process Guide](/Docs/README.md)**.
