@@ -64,6 +64,15 @@ The platform decouples high-level spatial mapping and ROS 2 node execution from 
   </tr>
   <tr>
     <td align="center" width="50%">
+      <img src=<img width="1131" height="621" alt="image" src="https://github.com/user-attachments/assets/4c437ca8-9e8a-4670-a737-66d1195cb313" />
+/>
+      <br />
+  <tr>
+    <th align="center" width="50%">3D Spatial Plot</th>
+    <th align="center" width="50%">Ramp Trajectory Map</th>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
       <img src="https://github.com/user-attachments/assets/e0e2c1f2-0f10-46f2-84f8-eae1930cf63f" alt="Outside of the Pipe" width="100%"/>
       <br />
       <sub><b>3D Odometry & Trajectory Plot</b></sub>
