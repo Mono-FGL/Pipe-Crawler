@@ -36,7 +36,12 @@ The platform separates high-level spatial processing from real-time motor contro
 * **Languages:** C++, Python, Arduino C
 
 ## Images 
+<img width="530" height="509" alt="image" src="https://github.com/user-attachments/assets/e0e2c1f2-0f10-46f2-84f8-eae1930cf63f" />
 
- 
+<img width="1279" height="395" alt="image" src="https://github.com/user-attachments/assets/c8f001ad-a785-4796-81ee-6c71a9d7cdd7" />
+
+<img width="1466" height="854" alt="image" src="https://github.com/user-attachments/assets/c6e8644b-7b6a-4993-b0d8-873b285150f5" />
+
+<img width="676" height="628" alt="image" src="https://github.com/user-attachments/assets/e7ca3813-c6f0-4da8-a335-e5847615fbdf" />
 
 ### [Download Process](/Docs/README.md)
