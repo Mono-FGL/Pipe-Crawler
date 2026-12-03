@@ -112,7 +112,7 @@ The platform decouples high-level spatial mapping and ROS 2 node execution from 
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/c6e8644b-7b6a-4993-b0d8-873b285150f5" alt="3D Spatial Plot" width="100%"/>
+      <img src="https://github.com/user-attachments/assets/e0e2c1f2-0f10-46f2-84f8-eae1930cf63f" alt="Outside of the Pipe" width="100%"/>
       <br />
       <sub><b>3D Odometry & Trajectory Plot</b></sub>
     </td>
@@ -130,12 +130,12 @@ The platform decouples high-level spatial mapping and ROS 2 node execution from 
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/e7ca3813-c6f0-4da8-a335-e5847615fbdf" alt="3D Pipe Reconstruction" width="100%"/>
+      <img src="https://github.com/user-attachments/assets/c6e8644b-7b6a-4993-b0d8-873b285150f5" alt="3D Spatial Plot" width="100%"/>
       <br />
       <sub><b>Internal Pipe 3D Point Cloud Reconstruction</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/e0e2c1f2-0f10-46f2-84f8-eae1930cf63f" alt="Outside of the Pipe" width="100%"/>
+      <img src="https://github.com/user-attachments/assets/e7ca3813-c6f0-4da8-a335-e5847615fbdf" alt="3D Pipe Reconstruction" width="100%"/>
       <br />
       <sub><b>Exterior View of Pipe Testbed</b></sub>
     </td>
