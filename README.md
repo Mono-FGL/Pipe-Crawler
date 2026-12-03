@@ -45,7 +45,6 @@ The platform separates high-level spatial processing from real-time motor contro
 <img width="676" height="628" alt="image" src="https://github.com/user-attachments/assets/e7ca3813-c6f0-4da8-a335-e5847615fbdf" />
 
 ### [Download Process](/Docs/README.md)
-
 <div align="center">
 
 # PipeCrawler: Pipe & Sewer 3D Mapping System
@@ -107,32 +106,21 @@ The platform decouples high-level spatial mapping and ROS 2 node execution from 
 
 <table>
   <tr>
+    <th align="center" width="50%">Physical Environment & Testing</th>
+    <th align="center" width="50%">Generated 3D Spatial Maps</th>
+  </tr>
+  <tr>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/e0e2c1f2-0f10-46f2-84f8-eae1930cf63f" alt="Chassis and Sensor Payload" width="100%"/>
+      <img src="https://github.com/user-attachments/assets/e0e2c1f2-0f10-46f2-84f8-eae1930cf63f" alt="Pipe Test Environment" width="100%"/>
       <br />
-      <sub><b>Hardware Prototype & Sensor Mount</b></sub>
+      <sub><b>Controlled Pipe Testbed & Crawler Chassis</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/e7ca3813-c6f0-4da8-a335-e5847615fbdf" alt="System Integration" width="100%"/>
+      <img src="https://github.com/user-attachments/assets/e7ca3813-c6f0-4da8-a335-e5847615fbdf" alt="Pipe 3D Point Cloud Map" width="100%"/>
       <br />
-      <sub><b>Electronics & Drivetrain Integration</b></sub>
+      <sub><b>Internal Pipe 3D Point Cloud Reconstruction</b></sub>
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="2">
-      <img src="https://github.com/user-attachments/assets/c6e8644b-7b6a-4993-b0d8-873b285150f5" alt="3D Point Cloud Reconstruction" width="90%"/>
-      <br />
-      <sub><b>Real-Time 3D Spatial Reconstruction & Telemetry</b></sub>
-    </td>
-  </tr>
-</table>
-
-</div>
-
-> **Note:** To swap in your ramp trajectory photo (`image_4a6667.jpg`), upload it to your GitHub README editor to generate its `https://github.com/user-attachments/assets/...` link, and paste it into a `<tr>` row in the table above.
-
----
-
-## 📂 Documentation
-
-For wiring schematics, ROS 2 launch instructions, and calibration steps, see the **[Full Setup & Process Guide](/Docs/README.md)**.
+    <td align="center" width="50%">
+      <img src="https://github.com/user-attachments/assets/image_2.png" alt="Outdoor
