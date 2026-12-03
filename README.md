@@ -95,7 +95,8 @@ The platform decouples high-level spatial mapping and ROS 2 node execution from 
   </tr>
   <tr>
     <td align="center" colspan="2">
-      <img src="PASTE_YOUR_FLOOR_PLAN_GITHUB_URL_HERE" alt="Lab Wing Closed-Loop Odometry" width="85%"/>
+      <img src="https://github.com/user-attachments/assets/21469ab6-2717-4395-ad54-325ee4c3cb7e" />
+ alt="Lab Wing Map 2d Odometry" width="85%"/>
       <br />
       <sub><b>Closed-Loop Drift & Pose Estimation Benchmark (Lab Wing Floor Plan)</b></sub>
     </td>
