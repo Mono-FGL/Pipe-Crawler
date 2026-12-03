@@ -45,6 +45,7 @@ The platform separates high-level spatial processing from real-time motor contro
 <img width="676" height="628" alt="image" src="https://github.com/user-attachments/assets/e7ca3813-c6f0-4da8-a335-e5847615fbdf" />
 
 ### [Download Process](/Docs/README.md)
+
 <div align="center">
 
 # PipeCrawler: Pipe & Sewer 3D Mapping System
@@ -106,21 +107,43 @@ The platform decouples high-level spatial mapping and ROS 2 node execution from 
 
 <table>
   <tr>
-    <th align="center" width="50%">Physical Environment & Testing</th>
-    <th align="center" width="50%">Generated 3D Spatial Maps</th>
+    <th align="center" width="50%">3D Spatial Plot</th>
+    <th align="center" width="50%">Ramp Trajectory Map</th>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/e0e2c1f2-0f10-46f2-84f8-eae1930cf63f" alt="Pipe Test Environment" width="100%"/>
+      <img src="https://github.com/user-attachments/assets/c6e8644b-7b6a-4993-b0d8-873b285150f5" alt="3D Spatial Plot" width="100%"/>
       <br />
-      <sub><b>Controlled Pipe Testbed & Crawler Chassis</b></sub>
+      <sub><b>3D Odometry & Trajectory Plot</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/e7ca3813-c6f0-4da8-a335-e5847615fbdf" alt="Pipe 3D Point Cloud Map" width="100%"/>
+      <img src="PASTE_YOUR_RAMP_PHOTO_GITHUB_URL_HERE" alt="Ramp Trajectory Overlay" width="100%"/>
+      <br />
+      <sub><b>Outdoor Ramp Calibration & Odometry Overlay</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <th align="center" width="50%">3D Pipe Reconstruction</th>
+    <th align="center" width="50%">Physical Pipe Exterior</th>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github.com/user-attachments/assets/e7ca3813-c6f0-4da8-a335-e5847615fbdf" alt="3D Pipe Reconstruction" width="100%"/>
       <br />
       <sub><b>Internal Pipe 3D Point Cloud Reconstruction</b></sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/image_2.png" alt="Outdoor
+      <img src="https://github.com/user-attachments/assets/e0e2c1f2-0f10-46f2-84f8-eae1930cf63f" alt="Outside of the Pipe" width="100%"/>
+      <br />
+      <sub><b>Exterior View of Pipe Testbed</b></sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+## 📂 Documentation
+
+For wiring schematics, ROS 2 launch instructions, and calibration steps, see the **[Full Setup & Process Guide](/Docs/README.md)**.
