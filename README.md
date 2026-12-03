@@ -64,7 +64,8 @@ The platform decouples high-level spatial mapping and ROS 2 node execution from 
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src=<img width="1131" height="621" alt="image" src="https://github.com/user-attachments/assets/4c437ca8-9e8a-4670-a737-66d1195cb313" />
+      <img src=<img width="1131" height="621" alt="image" src="https://github.com/user-attachments/assets/40861ace-7c08-4d0d-a7c4-07c80eba7fa0" />
+ />
 />
       <br />
   <tr>
