@@ -117,7 +117,9 @@ The platform decouples high-level spatial mapping and ROS 2 node execution from 
       <sub><b>3D Odometry & Trajectory Plot</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="PASTE_YOUR_RAMP_PHOTO_GITHUB_URL_HERE" alt="Ramp Trajectory Overlay" width="100%"/>
+      <img src="<img width="1279" height="686" alt="image" src="https://github.com/user-attachments/assets/7484a8ae-64b2-4956-a56c-81fdc052c2c6" />
+![Uploading image.png…]()
+" alt="Ramp Trajectory Overlay" width="100%"/>
       <br />
       <sub><b>Outdoor Ramp Calibration & Odometry Overlay</b></sub>
     </td>
