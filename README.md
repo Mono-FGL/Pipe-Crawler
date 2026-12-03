@@ -2,7 +2,7 @@
 
 [![ROS 2](https://img.shields.io/badge/ROS_2-Jazzy-blue.svg)](https://docs.ros.org/en/jazzy/)
 [![Platform](https://img.shields.io/badge/Platform-Raspberry_Pi_5_%7C_Arduino-green.svg)]()
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 
 **PipeCrawler** is a robotic platform designed to traverse, inspect, and generate 3D spatial maps of municipal pipeline networks and underground sewer infrastructure. By combining multi-sensor odometry with RGB-D depth sensing, the system reconstructs internal pipe geometry to aid in structural inspection, blockage detection, and preventative maintenance.
 
